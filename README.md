@@ -1,16 +1,42 @@
 # Vanilla Extension
 
 ![Java Version](https://img.shields.io/badge/Java-21-orange)
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
-![Target](https://img.shields.io/badge/Target-Paper%20/%20Folia%20/%20BTC--CORE-blue)
+![Target](https://img.shields.io/badge/Target-Paper-blue)
+![Typewriter](https://img.shields.io/badge/Typewriter-0.9.0--beta--177-purple)
 
-**Vanilla Extension** is a core integration module for **TypeWriter**, engineered for **BTC Studio** infrastructure. It bridges standard Minecraft mechanics with the TypeWriter engine, enabling triggering and configuration based on vanilla events.
+**Vanilla Extension** is a library of **346 entries** for **TypeWriter**, built for **BTC Studio** infrastructure. It bridges standard Minecraft mechanics with the Typewriter engine: react to vanilla events, count them in quests, read the player state and change it.
 
 ---
 
+## 🧩 Available Entries
+
+| Family | Count | Examples |
+|---|---|---|
+| Events | 106 | `bell_ring_event`, `villager_trade_event`, `player_fish_event`, `inventory_click_event` |
+| Objectives | 73 | `barrel_open_objective`, `gather_objective`, `level_reach_objective`, `target_hit_objective` |
+| Actions | 73 | `heal_action`, `gamemode_action`, `flight_action`, `set_movement_speed_attribute` (26 attribute actions) |
+| Audience filters | 45 | `sneaking_audience`, `daytime_audience`, `in_vehicle_audience`, `coordinate_audience` |
+| Facts | 26 | `player_health_fact`, `player_level_fact`, `weather_fact`, `time_of_day_fact` |
+| NPC activities | 20 | `follow_player_activity`, `patrol_visibility_detection_activity`, `hearing_activity`, `orbit_activity` |
+| Other | 3 | `on_player_input`, `on_player_visibility_detection`, `lock_npc_camera_bound` |
+
+The complete catalogue, one page per entry, is in the documentation.
+
+## ⌨️ Placeholders
+
+`weather_fact` also provides a `weather` placeholder. The extension declares no command and no permission.
+
+---
+
+## 📋 Requirements
+
+- **Typewriter** `0.9.0-beta-177`
+- Typewriter extensions **Basic**, **Quest**, **Entity** and **RoadNetwork** (declared as dependencies)
+- **Paper** (no Folia support is promised)
+
 ## ⚙️ Configuration
 
-Vanilla Extension configuration is managed via TypeWriter's manifest system.
+Nothing is configured in a file: add the entries you need in the Typewriter web panel and link them like any other entry.
 
 ## 🛠 Building & Deployment
 
@@ -25,8 +51,7 @@ cd TypeWriter-VanillaExtension
 ./gradlew clean build
 ```
 
-### Artifact Locations:
-- `build/libs/Vanilla-[Version].jar`
+Output: `build/libs/VanillaExtension-<version>.jar`
 
 ---
 
@@ -34,14 +59,9 @@ cd TypeWriter-VanillaExtension
 - **[TypeWriter](https://github.com/gabber235/Typewriter)** - The engine this extension is built for.
 - **[BTC Studio](https://github.com/RenaudRl)** - Maintenance and specialized optimizations.
 
----
+## 📖 Documentation
 
-## 📜 License
-Licensed under the **MIT License**.
-
-## Documentation
-
-Full documentation available at [BTC Studio Docs](https://docs.borntocraftstudio.net/extensions/free/vanilla/).
+Full documentation: [BTC Studio Docs](https://docs.borntocraftstudio.net/extensions/free/vanilla/).
 
 ---
 
