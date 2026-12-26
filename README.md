@@ -30,7 +30,7 @@ The complete catalogue, one page per entry, is in the documentation.
 
 ## 📋 Requirements
 
-- **Typewriter** `0.9.0-beta-177`
+- **Typewriter** `0.9.0-beta-178`
 - Typewriter extensions **Basic**, **Quest**, **Entity** and **RoadNetwork** (declared as dependencies)
 - **Paper** (no Folia support is promised)
 
